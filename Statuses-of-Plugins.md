@@ -1,5 +1,3 @@
-
-#Statuses of Plugins
 ##Known Working
 Plugin Name | Status of Plugin
 --- | --- 
