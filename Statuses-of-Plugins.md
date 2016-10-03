@@ -7,6 +7,7 @@ ProtocolSupport | Remapped Version Working [Here](https://jenkins.maxqia.com/job
 ##Known Broken
 Plugin Name | Status of Plugin
 --- | --- 
-WorldEdit/WorldGuard | Sponge version available, Bukkit version needs NMS and some Unimplemented Functions
+WorldEdit | Sponge version available, Bukkit version needs NMS and some Unimplemented Functions
+WorldGuard | Sponge Port "Planned", Needs Bukkit WorldEdit to Work
 HolographicDisplays | Needs a port to Sponge's NMS
 Advanced Portals | Needs metadata working properly, a port to Sponge's NMS, and needs the ENDER_SIGNAL effect
