@@ -11,3 +11,4 @@ WorldEdit | Sponge version available, Bukkit version needs NMS and some Unimplem
 WorldGuard | Sponge Port "Planned", Needs Bukkit WorldEdit to Work
 HolographicDisplays | Needs a port to Sponge's NMS
 Advanced Portals | Needs metadata working properly, a port to Sponge's NMS, and needs the ENDER_SIGNAL effect
+OldCombatMechanics | Needs more Bukkit support
