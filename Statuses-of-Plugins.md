@@ -3,6 +3,7 @@ Plugin Name | Status of Plugin
 --- | --- 
 ViaVersion | Remapped Version Working [Here](https://jenkins.maxqia.com/job/SpongePlugins/), Sponge Version in the Works
 ProtocolSupport | Remapped Version Working [Here](https://jenkins.maxqia.com/job/SpongePlugins/)
+EssentialsX | Usable ...
 
 ##Known Broken
 Plugin Name | Status of Plugin
