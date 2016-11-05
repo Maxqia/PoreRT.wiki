@@ -8,6 +8,7 @@ EssentialsX | Usable ..., might spam your server console with errors though
 ##Known Broken
 Plugin Name | Status of Plugin
 --- | --- 
+Any Permissions Plugin Ever | Just Please Don't, It won't work for Minecraft/Sponge commands
 WorldEdit | Sponge version available, Bukkit version needs NMS and some Unimplemented Functions
 WorldGuard | Sponge Port "Planned", Needs Bukkit WorldEdit to Work
 HolographicDisplays | Needs a port to Sponge's NMS
