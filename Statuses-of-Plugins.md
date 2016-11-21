@@ -4,7 +4,7 @@ Plugin Name | Status of Plugin
 ViaVersion | Remapped Version Working [Here](https://jenkins.maxqia.com/job/SpongePlugins/), Sponge Version in the Works
 ProtocolSupport | Remapped Version Working [Here](https://jenkins.maxqia.com/job/SpongePlugins/)
 EssentialsX | Usable ..., might spam your server console with errors though
-Advanced Portals | Working with [this](https://github.com/sekwah41/Advanced-Portals/pull/49) pr
+Advanced Portals | Working with [this](https://github.com/sekwah41/Advanced-Portals/pull/49) pull request
 
 ##Known Broken
 Plugin Name | Status of Plugin
