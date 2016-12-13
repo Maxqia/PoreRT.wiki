@@ -3,7 +3,6 @@ Plugin Name | Status of Plugin
 --- | --- 
 ViaVersion | Works perfectly, Sponge Version Available
 ProtocolSupport | Remapped Version Working [Here](https://jenkins.maxqia.com/job/SpongePlugins/)
-
 Advanced Portals | Working with [this](https://github.com/sekwah41/Advanced-Portals/pull/49) pull request
 
 ## Usable
