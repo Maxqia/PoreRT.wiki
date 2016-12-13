@@ -1,12 +1,18 @@
-##Known Working
+## Working
 Plugin Name | Status of Plugin
 --- | --- 
-ViaVersion | Remapped Version Working [Here](https://jenkins.maxqia.com/job/SpongePlugins/), Sponge Version in the Works
+ViaVersion | Works perfectly, Sponge Version Available
 ProtocolSupport | Remapped Version Working [Here](https://jenkins.maxqia.com/job/SpongePlugins/)
-EssentialsX | Usable ..., might spam your server console with errors though
+
 Advanced Portals | Working with [this](https://github.com/sekwah41/Advanced-Portals/pull/49) pull request
 
-##Known Broken
+## Usable
+Plugin Name | Status of Plugin
+--- | --- 
+EssentialsX | Usable ..., might spam your server console with errors though
+Residence | Things kinda work, but I wouldn't trust it (e.g some protections don't work)
+
+## Broken
 Plugin Name | Status of Plugin
 --- | --- 
 Any Permissions Plugin Ever | Just Please Don't, It won't work for Minecraft/Sponge commands
