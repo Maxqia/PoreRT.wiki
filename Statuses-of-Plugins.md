@@ -2,7 +2,7 @@
 Plugin Name | Status of Plugin
 --- | --- 
 ViaVersion | Works perfectly, Sponge Version Available
-ProtocolSupport | Works perfectly (In my dev enviroment, coming soon!)
+ProtocolSupport | Works perfectly!
 Advanced Portals | Working with [this](https://github.com/sekwah41/Advanced-Portals/pull/49) pull request
 DoubleJumpMinus | Works perfectly! /shill
 
