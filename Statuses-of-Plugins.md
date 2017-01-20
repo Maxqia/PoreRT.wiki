@@ -5,6 +5,7 @@ ViaVersion | Works perfectly, Sponge Version Available
 ProtocolSupport | Works perfectly!
 Advanced Portals | Working with [this](https://github.com/sekwah41/Advanced-Portals/pull/49) pull request
 DoubleJumpMinus | Works perfectly! /shill
+HolographicDisplays | Works with SpongeVanilla (Doesn't work with Forge though)
 
 ## Usable
 Plugin Name | Status of Plugin
@@ -18,5 +19,4 @@ Plugin Name | Status of Plugin
 Any Permissions Plugin Ever | Just Please Don't, It won't work for Minecraft/Sponge commands
 WorldEdit | Sponge version available, Bukkit version needs NMS and some Unimplemented Functions
 WorldGuard | Sponge Port "Planned", Needs Bukkit WorldEdit to Work
-HolographicDisplays | Needs a port to Sponge's NMS
 OldCombatMechanics | Needs more Bukkit support
