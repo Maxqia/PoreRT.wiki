@@ -20,3 +20,4 @@ Any Permissions Plugin Ever | Just Please Don't, It won't work for Minecraft/Spo
 WorldEdit | Sponge version available, Bukkit version needs NMS and some Unimplemented Functions
 WorldGuard | Sponge Port "Planned", Needs Bukkit WorldEdit to Work
 OldCombatMechanics | Needs more Bukkit support
+Multiverse | DO NOT USE! Your worlds won't be generated correctly.
